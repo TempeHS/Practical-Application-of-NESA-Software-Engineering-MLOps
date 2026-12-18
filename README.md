@@ -1,6 +1,6 @@
 # Practical Application of NESA Software Engineering MLOps
 
-This Jupyter Notebook collection is designed to support students in understanding Machine Learning Operations (MLOps) at the manual level of MLOps automation, specifically its practical processes as defined in the [NESA Software Engineering Course Specifications](https://library.curriculum.nsw.edu.au/341419dc-8ec2-0289-7225-6db7f2d751ef/94e1eb0a-0df7-4dbe-9b72-5d5e0d17143a/software-engineering-11-12-higher-school-certificate-course-specifications.PDF) pg 27. Students can then explore further how these processes can be automated under a DevOps/MLOps model.
+This Jupyter Notebook collection is designed to support students in understanding Machine Learning Operations (MLOps) at the manual level of MLOps automation, specifically its practical processes as defined in the [NESA Software Engineering Course Specifications](https://curriculum.nsw.edu.au/learning-areas/tas/software-engineering-11-12-2022/overview) pg 27. Students can then explore further how these processes can be automated under a DevOps/MLOps model.
 
 ![Course Specification MLOps Model](/images/MLOPS_Model.png)
 
@@ -51,7 +51,7 @@ Students should document the design phase in the [Design Jupyter Notbook](/works
 ### 2.1 Data Wrangling
 
 1. The [Understand The Data Demonstration](/2.Model_Development/2.1.Data_Wrangling/2.1.1.data_preview.ipynb) provides a demonstration of a basic data wrangling (also called data preprocessing) using the Pandas library and Matplotlib. To understand your dataset using snapshots, data summaries, graphs and descriptive statistics.
-2. The [Data Wrangling Demonstration](/2.Model_Development/2.1.Data_Wrangling/2.1.2.data_wranglish.ipynb) provides a demonstration of more advanced data wrangling. To clean and prepare the data for feature engineering and model training, ensuring that it is in a usable format.
+2. The [Data Wrangling Demonstration](/2.Model_Development/2.1.Data_Wrangling/2.1.2.data_wrangling.ipynb) provides a demonstration of more advanced data wrangling. To clean and prepare the data for feature engineering and model training, ensuring that it is in a usable format.
 
 ### 2.2 Feature Engineering
 
@@ -59,18 +59,18 @@ Students should document the design phase in the [Design Jupyter Notbook](/works
 
 ### 2.3 Model Training
 
-1. The [Raw Demonstration](/2.Model_Development/2.3.Model_Training/2.3.1.raw_course_specification.ipynb) of the course specification provides a direct application (after debugging) of each step of the algorithm.
+1. The [Raw Demonstration](/2.Model_Development/2.3.Model_Training/2.3.2.Linear_Regression.ipynb) of the course specification provides a direct application (after debugging) of each step of the algorithm.
 
    > [!Note]
    > There are some variations from the NESA course specifications to address syntax errors, missing methods and readability.
 
-2. The [Graphical Demonstration](/2.Model_Development/2.3.Model_Training/2.3.2.graphical_course_specification.ipynb) of the course specifications provides graphs visualising each step of the algorithm.
-3. The [CSV Demonstration](/2.Model_Development/2.3.Model_Training/2.3.3.CSV_course_specification.ipynb) of the course specifications uses a CSV upload of the data so larger model training data sets can be used.
-4. The [SQL Demonstration](/2.Model_Development/2.3.Model_Training/2.3.4.SQL_course_specification.ipynb) of the course specifications imports the data from a SQL database so the data can be managed in a database.
+2. The [Graphical Demonstration](/2.Model_Development/2.3.Model_Training/2.3.2.Linear_Regression.ipynb) of the course specifications provides graphs visualising each step of the algorithm.
+3. The [CSV Demonstration](https://github.com/TempeHS/NESA_Course_Specifications_Linear_Regression/blob/main/examples/3.CSV_course_specification.ipynb) of the course specifications uses a CSV upload of the data so larger model training data sets can be used.
+4. The [SQL Demonstration](https://github.com/TempeHS/NESA_Course_Specifications_Linear_Regression/blob/main/examples/4.SQL_course_specification.ipynb) of the course specifications imports the data from a SQL database so the data can be managed in a database.
 
 ### 2.4 Model Testing and Validation
 
-1. The [Model Testing and Validation Demonstration](/2.Model_Development/2.4.Model_Testing_and_Validation/2.4.1.model_test_and_validate.ipynb) provides a number of ways to evaluate, test and validate your model using a second set of test data and then refine your model. This demonstration uses a different regression algorithm to the course specifications.
+1. The [Model Testing and Validation Demonstration](/2.Model_Development/2.4.Model_Testing_and_Validation/2.4.1.Model_Evaluation.ipynb) provides a number of ways to evaluate, test and validate your model using a second set of test data and then refine your model. This demonstration uses a different regression algorithm to the course specifications.
 
 ## 3. MLOps Operations Phase
 
