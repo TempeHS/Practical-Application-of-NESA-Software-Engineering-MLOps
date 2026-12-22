@@ -1,6 +1,6 @@
 # Practical Application of NESA Software Engineering MLOps
 
-This Jupyter Notebook collection is designed to support students in understanding Machine Learning Operations (MLOps) at the manual level of MLOps automation, specifically its practical processes as defined in the [NESA Software Engineering Course Specifications](https://curriculum.nsw.edu.au/learning-areas/tas/software-engineering-11-12-2022/overview) pg 27. Students can then explore further how these processes can be automated under a DevOps/MLOps model.
+This Jupyter Notebook collection is designed to support students in understanding Machine Learning Operations (MLOps) at the manual level of MLOps automation, specifically its practical processes as defined in the [NESA Software Engineering Course Specifications](https://library.curriculum.nsw.edu.au/341419dc-8ec2-0289-7225-6db7f2d751ef/f56c20d7-84b0-4c23-8c82-4c29116010c2/software-engineering-11-12-2022-higher-school-certificate-course-specifications.PDF) pg 27. Students can then explore further how these processes can be automated under a DevOps/MLOps model.
 
 ![Course Specification MLOps Model](/images/MLOPS_Model.png)
 
@@ -25,7 +25,7 @@ To implement MLOps, a team will progress through three levels of automation.
 
 ## 1. MLOps Design Phase
 
-Students should document the design phase in the [Design Jupyter Notbook](/workspaces/Practical-Application-of-NESA-Software-Engineering-MLOps/1.Design/Design.ipynb).
+Students should document the design phase in the [Design Jupyter Notebook](/1.Design/Design.ipynb).
 
 1. Defining the business problem to be solved
 
@@ -41,7 +41,7 @@ Students should document the design phase in the [Design Jupyter Notbook](/works
 
 4. Researching available data.
 
-   - Sales Force have sourced and provided a validated raw data set. The data is saved in the CSV file [2.1.2.Diabeties_Sample_Data.csv](/2.Model_Development/2.1.Data_Wrangling/2.1.2.Diabeties_Sample_Data.csv).
+   - Sales Force have sourced and provided a validated raw data set. The data is saved in the CSV file [2.1.2.diabetes_sample_data.csv](/2.Model_Development/2.1.Data_Wrangling/2.1.2.diabetes_sample_data.csv).
 
      > [!Important]
      > The information and ranges provided below are to help students understand the domain of the data, it is not intended as medical or diagnostic advice.
@@ -59,14 +59,12 @@ Students should document the design phase in the [Design Jupyter Notbook](/works
 
 ### 2.3 Model Training
 
-1. The [Raw Demonstration](/2.Model_Development/2.3.Model_Training/2.3.2.Linear_Regression.ipynb) of the course specification provides a direct application (after debugging) of each step of the algorithm.
+1. The [Split Training and Testing Data Demonstration](/2.Model_Development/2.3.Model_Training/2.3.1.Split_Training_and_Testing_Data.ipynb) splits the model-ready data set into a training set, used to train the model, and a testing set, used later to test and validate the model.
+2. The [Linear Regression Demonstration](/2.Model_Development/2.3.Model_Training/2.3.2.Linear_Regression.ipynb) trains a linear regression model on the engineered features to predict disease progression.
+3. The [Polynomial Regression Demonstration](/2.Model_Development/2.3.Model_Training/2.3.3.Polynomial_Regression.ipynb) trains a polynomial regression model for data that does not follow a linear pattern.
 
-   > [!Note]
-   > There are some variations from the NESA course specifications to address syntax errors, missing methods and readability.
-
-2. The [Graphical Demonstration](/2.Model_Development/2.3.Model_Training/2.3.2.Linear_Regression.ipynb) of the course specifications provides graphs visualising each step of the algorithm.
-3. The [CSV Demonstration](https://github.com/TempeHS/NESA_Course_Specifications_Linear_Regression/blob/main/examples/3.CSV_course_specification.ipynb) of the course specifications uses a CSV upload of the data so larger model training data sets can be used.
-4. The [SQL Demonstration](https://github.com/TempeHS/NESA_Course_Specifications_Linear_Regression/blob/main/examples/4.SQL_course_specification.ipynb) of the course specifications imports the data from a SQL database so the data can be managed in a database.
+> [!Note]
+> For demonstrations of the linear regression algorithm as written in the NESA course specifications, including CSV and SQL data sources, see [NESA Course Specifications Linear Regression](https://github.com/TempeHS/NESA_Course_Specifications_Linear_Regression).
 
 ### 2.4 Model Testing and Validation
 
@@ -76,7 +74,7 @@ Students should document the design phase in the [Design Jupyter Notbook](/works
 
 ### 3.1 Deploying a Model
 
-1. The [Model Deployment](/3.Operations/3.1.Deploy_Model/3.1.1.Basic_Model_Depolyment.ipynb) exports the model so a separate Python implementation can use it to make predictions. The demonstration also includes how to save a Matplotlib image so it can be used in a UI or served by an API.
+1. The [Model Deployment](/3.Operations/3.1.Deploy_Model/3.1.1.Basic_Model_Deployment.ipynb) loads the model you trained and evaluated so a separate Python implementation can use it to make predictions. The demonstration also includes how to save a Matplotlib image so it can be used in a UI or served by an API.
 
 ### 3.2 Supporting operations/use
 
